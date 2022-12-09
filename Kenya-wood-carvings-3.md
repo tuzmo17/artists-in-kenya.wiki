@@ -1,0 +1,22 @@
+Wood carving is a very popular craft in Kenya. These carvings are made from wood, which can be found in abundance in Kenya. Some <a href="https://www.tuzmo.com/arts-crafts-and-artisans-of-kenya/">Kenya wood carvings</a> serve as ornaments, while others can also be used for utility purposes.
+History of Kenyan Wood Carvings
+Kenya has a long history of wood carving. Kenyan wood carvers have been making intricate and beautiful artifacts of wood carving for hundreds of years. The 12th century was the beginning of Kenyan woodcarving. This carving is now kept in the British Museum. It shows a man and woman wearing traditional clothes.
+European settlers started to appreciate Kenyan wood carvings in the colonial era. Many settlers asked Kenyan wood carvers if they could create furniture or other decorative items for their homes. Kenyan wood carvers are still alive and well today. Kenyan woodcarvers continue to create unique and beautiful works of art that are loved by both locals, and foreigners.
+The Materials that Make Kenyan Wood Carvings
+<a href="https://www.tuzmo.com/arts-crafts-and-artisans-of-kenya/">Kenya wood carvings</a> can be made from a wide range of woods. Each one has its unique properties. Acacia wood is the most widely used type of wood for Kenyan woodcarving. Acacia is well-known for its durability and strength. This makes it an ideal material to create intricate carvings. Mahogany, olivewood, and ebony are also popular woods for Kenyan carving.
+Each wood variety has its unique grain pattern, color and characteristics. Kenyan carvers can create distinctive pieces of art from these unique woods. Kenyan carvers often combine various woods to create unique pieces. Kenyan woodcarvings use carefully selected materials to ensure high quality. In order to create lasting and beautiful pieces of art, we only use the finest woods.
+The Forms & Techniques of Kenyan Wood Carvings
+Kenyan woodcarvings are among the most exquisite and beautiful in the entire world. The types of Kenyan woodcarvings will vary depending on which tribe they are from and where they were made.
+Tribal mask is most commonly used in Kenyan wood carving. These masks are used to represent ancestors and spirits in ceremonies and rituals. These masks are very rich in detail and have bright colors.
+Another popular <a href="https://www.tuzmo.com/arts-crafts-and-artisans-of-kenya/">Kenya wood carvings</a> form is the sculpture. These can be carved in almost any shape and are often animals or humans. They are usually large and impressive and are often treated as art and functional objects.
+Also, jewelry can be made from Kenyan wood carvings. This includes necklaces, bracelets, rings, and other jewelry. These pieces may be carved using symbols or designs with special meanings for the wearer.
+How Much Does Kenya Wood Carvings Cost?
+Kenyan woodcarvings are stunning pieces of art that can also be found in other parts of the world. These carvings may cost you differently depending on how intricate the design is and what size of wood they are made from.
+A small <a href="https://www.tuzmo.com/arts-crafts-and-artisans-of-kenya/">Kenya wood carvings</a> can be purchased for $30-$50. The cost of a medium-sized car can be $100 to $500. Larger carvings may run upwards of $1,000.
+A Kenyan woodcarving can be expensive, but it does not always indicate the quality. There are many factors which influence the cost of carvings. Therefore, it is important to select a piece you are happy with.
+Where can I find a Gallery selling Kenyan Wood carvings for sale?
+If you are looking for a gallery selling <a href="https://www.tuzmo.com/arts-crafts-and-artisans-of-kenya/">Kenya wood carvings</a>, it is worth doing a search online. There will be many results including online and brick-and–mortar shops.
+Another option is to contact local art galleries. Many of these galleries offer work by many artists, even from Kenya.
+There are also numerous festivals and fairs in Kenya that showcase Kenyan woodcarvings. This is a great opportunity to see many carvings and meet the artist who created them.
+Conclusion
+Kenya's wood carvings have a unique quality. It is worth learning about them to help you understand Kenyan culture. We hope you have gained some understanding about the meaning and importance of these carvings. If you're ever visiting Kenya, make sure you check out these carvings. Or visit <a href="https://www.tuzmo.com/arts-crafts-and-artisans-of-kenya/">Kenya wood carvings</a>.
