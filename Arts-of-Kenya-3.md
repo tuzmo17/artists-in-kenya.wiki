@@ -1,0 +1,22 @@
+One of Kenya's greatest assets is its diversity. Each region in East Africa has its own culture. There are many kinds of Kenyan art work and crafts, some more well-known than others. We provide an overview here of some of the most recognizable <a href="https://www.tuzmo.com/arts-crafts-and-artisans-of-kenya/">arts of Kenya</a>.
+The History and Empowerment of Arts of Kenya
+Kenyan art and craft are a reflection on the country's rich cultural heritage. Kenyan artists have created beautiful, original works that reflect the country's culture and traditions.
+The pre-colonial era when different tribes inhabited Kenya is the time that Kenyan arts and craft began. Each tribe had its unique culture and traditions. These were reflected by their art and craftwork. Western influences started to influence Kenya in 1920 when it became a British colony. This resulted in a mix of Western and Traditional styles in Kenyan arts.
+People are seeking to reconnect with their culture roots and have noticed a renewed interest in traditional Kenyan crafts and arts in recent years. This has enabled Kenyan artists to make a living and sell their art internationally.
+The country's rich cultural heritage is marked by the importance of the history and empowerment of <a href="https://www.tuzmo.com/arts-crafts-and-artisans-of-kenya/">arts of Kenya</a>. We can help Kenyan artists by supporting them.
+Symbols, and Objects Cultural Value
+Kenya's culture and heritage are reflected in Kenya's craft and art. Kenya is home to a vast array of craft and art, from traditional pottery to modern paintings.
+These are some examples of symbols and cultural objects that are most in demand in Kenya.
+•	Maasai Moran: Maasai people are nomadic people living in southern Kenya or northern Tanzania. The Moran, a young soldier who has had years of training. He is responsible in his tribe's safety and is highly respected by the community.
+•	Kikuyu Thangi: Kenya’s largest ethnicity, the Kikuyu. The Thangi (traditional garment worn by Kikuyu woman) is called the Thangi. It is made with brightly colored fabric and is decorated by intricate beadwork. Thangi symbolizes womanhood and is an integral part of Kikuyu ceremonies as well as the development of local <a href="https://www.tuzmo.com/arts-crafts-and-artisans-of-kenya/">arts of Kenya</a>.
+•	Samburu Sandals: These are nomadic people from northern Kenya. Their beautiful, handcrafted sandals, made from leather and embellished with shells and colorful beads, are well-known. Samburu sandals serve two purposes: they are practical and also help to identify the wearer.
+Tips for Visiting African Art Exhibits
+Make sure to allow yourself plenty of time for exploring Kenya's cultural heritage. Visit one of the many art and crafts exhibitions throughout the year. This is a great place to start. Here are some tips that will help you make the most from your visit.
+•	It is a good idea to check the schedule before you go so you can be sure to get the one that interests you the most.
+•	Comfortable footwear and clothing is important because you'll be walking a lot.
+•	Take along a camera so you can capture the stunning <a href="https://www.tuzmo.com/arts-crafts-and-artisans-of-kenya/">arts of Kenya</a>.
+•	Remember to bargain when you purchase souvenirs from the stalls. This is all part of the fun!
+How to preserve arts of Kenya
+Kenya has a rich tapestry in cultures and Kenyan crafts reflect this diversity. Kenyan artisans create exquisite works of art in many mediums, including painting or sculpture and woodworking.
+It is crucial to support local artisans, and buy Kenyan products, in order for Kenyan culture to be preserved. Doing so will help the country preserve its cultural heritage as well as improve the livelihoods and quality of its citizens? You should look for products made from traditional techniques and handcrafted items when you shop for <a href="https://www.tuzmo.com/arts-crafts-and-artisans-of-kenya/">arts of Kenya</a>. These items are more authentic and of higher quality than mass-produced ones.
+You should spend some time exploring Kenya's many galleries and markets while you are visiting the country. This is where you'll find amazing art from traditional folk painting to contemporary sculptures. Original pieces of Kenyan art are a wonderful souvenir. They capture the essence Kenya's people and culture. You can visit our website by clicking on <a href="https://www.tuzmo.com/arts-crafts-and-artisans-of-kenya/">arts of Kenya</a>.
